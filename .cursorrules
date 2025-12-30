@@ -1,0 +1,12 @@
+# CV Papers Repository
+
+## Environment
+Activate virtualenv: `source ~/.virtualenvs/cvpaper/bin/activate`
+
+## Goal
+Build a repository for CV conference papers with abstracts and paper details to:
+- Easily find papers related to a specific paper
+- Identify SOTA states
+
+## Rules
+- ignore ".bac" folder

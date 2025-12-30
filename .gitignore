@@ -1,0 +1,19 @@
+# Conference HTML files and assets (root level only)
+/Conferences/
+.bac/
+
+# Python cache files (matches at all directory levels)
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated output files
+
+
+# System files
+.DS_Store
+
+# Virtual environment (if used)
+.venv/
+venv/
+env/
